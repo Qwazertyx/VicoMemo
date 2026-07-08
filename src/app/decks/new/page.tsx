@@ -4,15 +4,9 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/client";
-import type { Category } from "@/lib/types";
+import { CATEGORY_OPTIONS, type Category } from "@/lib/types";
 
-const CATEGORIES: { value: Category; label: string }[] = [
-  { value: "language", label: "Language" },
-  { value: "geography", label: "Geography" },
-  { value: "health", label: "Health" },
-  { value: "science", label: "Science" },
-  { value: "other", label: "Other" },
-];
+const CATEGORIES = CATEGORY_OPTIONS;
 
 export default function NewDeckPage() {
   const supabase = createClient();
@@ -73,6 +67,7 @@ export default function NewDeckPage() {
           </label>
           <input
             required
+            maxLength={200}
             value={title}
             onChange={(e) => setTitle(e.target.value)}
             placeholder="e.g. French verbs, Guitar chords…"
@@ -88,6 +83,7 @@ export default function NewDeckPage() {
             value={description}
             onChange={(e) => setDescription(e.target.value)}
             rows={3}
+            maxLength={2000}
             placeholder="What is this deck about?"
             className="w-full rounded-xl border border-ink-200 bg-white px-3 py-2.5 text-sm outline-none focus:border-accent focus:ring-2 focus:ring-accent/20"
           />

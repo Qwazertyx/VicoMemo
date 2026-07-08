@@ -135,6 +135,18 @@ export function TrainingSession({
     [pos, total]
   );
 
+  // Keyboard shortcuts: ← rate "didn't know", → rate "knew it".
+  useEffect(() => {
+    if (phase !== "active") return;
+    function onKey(e: KeyboardEvent) {
+      if (e.key === "ArrowLeft") onSwipe("left");
+      else if (e.key === "ArrowRight") onSwipe("right");
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase, pos, queue]);
+
   // ---- Render states ----
   if (phase === "loading") {
     return <CenteredNote>Preparing your session…</CenteredNote>;

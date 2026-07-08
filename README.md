@@ -1,4 +1,4 @@
-# MemoDeck 🧠
+# VicoMemo 🧠
 
 A flashcard web app for memorising anything — languages, geography, science, first
 aid — with **tap-to-flip cards**, **swipe-to-rate training**, **spaced repetition**,
@@ -23,12 +23,25 @@ Built with **Next.js 14 (App Router)** + **TypeScript** + **Tailwind CSS** +
 - **Progress dashboard** — total reviews, accuracy, day streak, cards mastered, a 14-day
   activity chart, and a per-deck breakdown.
 
-### Starter decks
-1. **Japanese Essentials** — ~50 top travel words/phrases (English → kana + romaji)
-2. **Polish Essentials** — ~50 top words/phrases
-3. **World Capitals & Flags** — 42 capitals + flag-recognition cards
-4. **First Aid & Everyday Survival** — 28 potentially life-saving cards
-5. **Science Essentials** — 30 core biology/chemistry/physics/astronomy facts
+### Starter decks (11 public decks, ~1,400 cards)
+Languages (English prompt → target language; romanization for JP/KO):
+1. **Spanish Essentials** · 2. **French Essentials** · 3. **Japanese Essentials** ·
+   4. **Korean Essentials** · 5. **Polish Essentials** — ~140–175 high-frequency words each
+6. **English Vocabulary Builder** — ~110 useful words with definitions
+
+Geography:
+7. **World Capitals (All Countries)** — the capital of all 197 countries
+8. **Flags of the World** — every country's flag (emoji generated from ISO codes)
+
+Knowledge:
+9. **How to Learn (Study Science)** — evidence-based learning techniques, sources
+   cited on each card and in [`docs/learning-science-sources.md`](docs/learning-science-sources.md)
+10. **First Aid & Everyday Survival** — 28 potentially life-saving cards
+11. **Science Essentials** — 30 core biology/chemistry/physics/astronomy facts
+
+> Deck content lives in plain data files under `scripts/data/`. Edit those and run
+> `npm run seed:gen` to regenerate `supabase/seed.sql` — e.g. to grow any language
+> deck toward 500 words, just add rows to its file.
 
 ---
 

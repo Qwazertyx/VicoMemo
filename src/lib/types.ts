@@ -3,7 +3,17 @@ export type Category =
   | "geography"
   | "health"
   | "science"
+  | "learning"
   | "other";
+
+export const CATEGORY_OPTIONS: { value: Category; label: string }[] = [
+  { value: "language", label: "Language" },
+  { value: "geography", label: "Geography" },
+  { value: "science", label: "Science" },
+  { value: "health", label: "Health" },
+  { value: "learning", label: "Learning" },
+  { value: "other", label: "Other" },
+];
 
 export interface Deck {
   id: string;

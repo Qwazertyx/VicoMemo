@@ -6,6 +6,7 @@ const CATEGORY_STYLE: Record<Category, { label: string; className: string }> = {
   geography: { label: "Geography", className: "bg-emerald-50 text-emerald-600" },
   health: { label: "Health", className: "bg-rose-50 text-rose-600" },
   science: { label: "Science", className: "bg-sky-50 text-sky-600" },
+  learning: { label: "Learning", className: "bg-amber-50 text-amber-600" },
   other: { label: "Other", className: "bg-ink-100 text-ink-600" },
 };
 

@@ -34,9 +34,9 @@ export function Navbar() {
       <nav className="mx-auto flex max-w-5xl items-center justify-between px-5 py-3">
         <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight">
           <span className="grid h-7 w-7 place-items-center rounded-lg bg-ink-900 text-sm text-white">
-            M
+            V
           </span>
-          <span>MemoDeck</span>
+          <span>VicoMemo</span>
         </Link>
 
         <div className="flex items-center gap-1 text-sm sm:gap-2">

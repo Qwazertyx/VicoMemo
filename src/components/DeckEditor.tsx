@@ -4,15 +4,9 @@ import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
-import type { Card, Category, Deck } from "@/lib/types";
+import { CATEGORY_OPTIONS, type Card, type Category, type Deck } from "@/lib/types";
 
-const CATEGORIES: { value: Category; label: string }[] = [
-  { value: "language", label: "Language" },
-  { value: "geography", label: "Geography" },
-  { value: "health", label: "Health" },
-  { value: "science", label: "Science" },
-  { value: "other", label: "Other" },
-];
+const CATEGORIES = CATEGORY_OPTIONS;
 
 export function DeckEditor({
   deck,
@@ -209,12 +203,14 @@ export function DeckEditor({
           <input
             value={front}
             onChange={(e) => setFront(e.target.value)}
+            maxLength={5000}
             placeholder="Front (question / prompt)"
             className="rounded-xl border border-ink-200 px-3 py-2.5 text-sm outline-none focus:border-accent focus:ring-2 focus:ring-accent/20"
           />
           <input
             value={back}
             onChange={(e) => setBack(e.target.value)}
+            maxLength={5000}
             placeholder="Back (answer)"
             className="rounded-xl border border-ink-200 px-3 py-2.5 text-sm outline-none focus:border-accent focus:ring-2 focus:ring-accent/20"
           />

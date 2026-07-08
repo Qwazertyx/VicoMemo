@@ -7,11 +7,20 @@ import { createClient } from "@/lib/supabase/client";
 
 type Mode = "login" | "signup";
 
+/**
+ * Only allow same-origin, path-based redirects (must start with a single "/").
+ * Prevents open-redirect via a crafted ?redirect=https://evil.com link.
+ */
+function safeRedirect(value: string | null): string {
+  if (value && /^\/(?!\/)/.test(value)) return value;
+  return "/decks";
+}
+
 export function AuthForm({ mode }: { mode: Mode }) {
   const supabase = createClient();
   const router = useRouter();
   const params = useSearchParams();
-  const redirect = params.get("redirect") || "/decks";
+  const redirect = safeRedirect(params.get("redirect"));
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
 import { getPublicDecks, getUserDecks } from "@/lib/data";
-import { DeckCard } from "@/components/DeckCard";
+import { DeckBrowser } from "@/components/DeckBrowser";
 
 export const dynamic = "force-dynamic";
 
@@ -34,54 +34,11 @@ export default async function DecksPage() {
         </Link>
       </div>
 
-      {user && (
-        <section className="mt-10">
-          <h2 className="text-sm font-semibold uppercase tracking-wider text-ink-400">
-            Your decks
-          </h2>
-          {myDecks.length === 0 ? (
-            <p className="mt-4 rounded-2xl border border-dashed border-ink-200 p-6 text-sm text-ink-500">
-              You haven&apos;t created any decks yet.{" "}
-              <Link href="/decks/new" className="font-medium text-accent hover:underline">
-                Create your first deck →
-              </Link>
-            </p>
-          ) : (
-            <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {myDecks.map((d) => (
-                <DeckCard
-                  key={d.id}
-                  id={d.id}
-                  title={d.title}
-                  description={d.description}
-                  category={d.category}
-                  cardCount={d.card_count}
-                  badge={d.is_public ? "Public" : "Private"}
-                />
-              ))}
-            </div>
-          )}
-        </section>
-      )}
-
-      <section className="mt-10">
-        <h2 className="text-sm font-semibold uppercase tracking-wider text-ink-400">
-          Community & starter decks
-        </h2>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {communityDecks.map((d) => (
-            <DeckCard
-              key={d.id}
-              id={d.id}
-              title={d.title}
-              description={d.description}
-              category={d.category}
-              cardCount={d.card_count}
-              badge={d.is_system ? "Starter" : undefined}
-            />
-          ))}
-        </div>
-      </section>
+      <DeckBrowser
+        myDecks={myDecks}
+        communityDecks={communityDecks}
+        isAuthed={!!user}
+      />
 
       {!user && (
         <p className="mt-10 rounded-2xl bg-accent-soft p-5 text-sm text-ink-700">

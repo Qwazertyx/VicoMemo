@@ -1,12 +1,13 @@
 {
-  "name": "memodeck",
+  "name": "vicomemo",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "seed:gen": "node scripts/generate-seed.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.5.2",

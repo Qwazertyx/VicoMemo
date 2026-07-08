@@ -1,5 +1,5 @@
 -- =============================================================
--- MemoDeck database schema
+-- VicoMemo database schema
 -- Run this in the Supabase SQL editor (Dashboard -> SQL -> New query)
 -- BEFORE running seed.sql.
 -- =============================================================
@@ -11,9 +11,13 @@ create extension if not exists "pgcrypto";
 do $$
 begin
   if not exists (select 1 from pg_type where typname = 'deck_category') then
-    create type deck_category as enum ('language', 'geography', 'health', 'science', 'other');
+    create type deck_category as enum
+      ('language', 'geography', 'health', 'science', 'learning', 'other');
   end if;
 end $$;
+
+-- If the type already exists from an earlier run, make sure 'learning' is present.
+alter type deck_category add value if not exists 'learning';
 
 -- ---------- profiles ----------
 create table if not exists public.profiles (
@@ -81,6 +85,28 @@ create table if not exists public.saved_decks (
   created_at timestamptz not null default now(),
   primary key (user_id, deck_id)
 );
+
+-- ---------- Length limits (defense-in-depth against oversized input) ----------
+-- Added idempotently so this works whether or not the tables already existed.
+do $$
+begin
+  if not exists (select 1 from pg_constraint where conname = 'decks_title_len') then
+    alter table public.decks add constraint decks_title_len
+      check (char_length(title) between 1 and 200);
+  end if;
+  if not exists (select 1 from pg_constraint where conname = 'decks_desc_len') then
+    alter table public.decks add constraint decks_desc_len
+      check (description is null or char_length(description) <= 2000);
+  end if;
+  if not exists (select 1 from pg_constraint where conname = 'cards_front_len') then
+    alter table public.cards add constraint cards_front_len
+      check (char_length(front) between 1 and 5000);
+  end if;
+  if not exists (select 1 from pg_constraint where conname = 'cards_back_len') then
+    alter table public.cards add constraint cards_back_len
+      check (char_length(back) between 1 and 5000);
+  end if;
+end $$;
 
 -- =============================================================
 -- Auto-create a profile row when a new auth user signs up.

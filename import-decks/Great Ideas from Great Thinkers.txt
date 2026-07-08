@@ -1,0 +1,31 @@
+# Great Ideas from Great Thinkers — front | back (one card per line). Drop this file on the "Create a deck" page.
+Charles Darwin | Evolution by natural selection: helpful heritable traits spread over generations.
+Isaac Newton | Universal gravitation and the laws of motion that govern all objects.
+Albert Einstein | Relativity: space and time are linked, and are relative to the observer.
+Nicolaus Copernicus | Heliocentrism: the Earth orbits the Sun, not the other way around.
+Galileo Galilei | Testing nature through experiment and the telescope, a father of modern science.
+Socrates | Question everything; true wisdom begins with knowing how little you know.
+Plato | The world we see is an imperfect shadow of ideal, perfect "Forms."
+Aristotle | Knowledge comes from observing the real world; the founder of formal logic.
+Rene Descartes | "I think, therefore I am": doubt everything to find what is certain.
+Immanuel Kant | Act only on principles you could will to become universal laws.
+John Locke | The mind begins as a blank slate, and government rests on the consent of the governed.
+Adam Smith | Free markets, guided as if by an "invisible hand," can coordinate an economy.
+Karl Marx | History is driven by class struggle over who controls production.
+Sigmund Freud | Much of the mind is unconscious and quietly shapes our behavior.
+Friedrich Nietzsche | Create your own values in a world without pre-given meaning.
+Gregor Mendel | Traits are passed on in discrete units, the foundation of genetics.
+Marie Curie | Pioneered the study of radioactivity, winning Nobel Prizes in two sciences.
+Alan Turing | Defined computation and the idea of a universal machine, a father of computer science.
+Ada Lovelace | Saw that machines could go beyond mere calculation, writing the first algorithm.
+John Maynard Keynes | Governments can spend to soften economic downturns.
+Confucius | Social harmony grows from personal virtue, respect, and reciprocity.
+Niccolo Machiavelli | Analyzed political power as it really is, not as it ought to be.
+Thomas Kuhn | Science advances through revolutionary "paradigm shifts," not just steady progress.
+Noam Chomsky | Humans are born with an innate capacity for language.
+Rachel Carson | Showed how pesticides harm ecosystems, sparking the modern environmental movement.
+Rosalind Franklin | Her X-ray images revealed the double-helix shape of DNA.
+Euclid | Built all of geometry from a handful of axioms, a model of logical proof.
+Pythagoras | The relationship among a right triangle's sides: a squared plus b squared equals c squared.
+Charles Babbage | Designed the first mechanical general-purpose computer, the Analytical Engine.
+Leonardo da Vinci | Blended art and science, embodying the curious "Renaissance mind."

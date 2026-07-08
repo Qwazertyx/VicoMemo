@@ -11,6 +11,9 @@ interface Props {
   deckId: string;
   deckTitle: string;
   cards: Card[];
+  /** Total cards in the full deck; if greater than `cards.length` a study
+   * limit is active and we surface that in the UI. */
+  deckCardCount?: number;
   initialProgress: Record<string, CardProgress>;
   isAuthed: boolean;
 }
@@ -28,10 +31,12 @@ export function TrainingSession({
   deckId,
   deckTitle,
   cards,
+  deckCardCount,
   initialProgress,
   isAuthed,
 }: Props) {
   const supabase = createClient();
+  const isLimited = (deckCardCount ?? cards.length) > cards.length;
   const userIdRef = useRef<string | null>(null);
   const progressRef = useRef<Record<string, CardProgress>>({
     ...initialProgress,
@@ -158,15 +163,31 @@ export function TrainingSession({
         <div className="text-4xl">🎉</div>
         <h1 className="mt-3 text-2xl font-semibold">You&apos;re all caught up!</h1>
         <p className="mt-2 text-ink-500">
-          No cards in <span className="font-medium">{deckTitle}</span> are due for
-          review right now. Come back later, or practice the whole deck anyway.
+          {isLimited ? (
+            <>
+              None of the first{" "}
+              <span className="font-medium">{cards.length}</span> cards in{" "}
+              <span className="font-medium">{deckTitle}</span> are due right now.
+            </>
+          ) : (
+            <>
+              No cards in <span className="font-medium">{deckTitle}</span> are due
+              for review right now. Come back later, or practice the whole deck
+              anyway.
+            </>
+          )}
         </p>
+        {isLimited && (
+          <p className="mt-3 text-sm text-ink-400">
+            Learned these? Raise your study limit on the deck page to add more.
+          </p>
+        )}
         <div className="mt-6 flex flex-wrap justify-center gap-2">
           <button
             onClick={() => startSession(true)}
             className="rounded-xl bg-ink-900 px-5 py-2.5 text-sm font-medium text-white hover:bg-ink-800"
           >
-            Practice all cards
+            {isLimited ? "Practice these again" : "Practice all cards"}
           </button>
           <Link
             href={`/decks/${deckId}`}
@@ -233,9 +254,16 @@ export function TrainingSession({
         <Link href={`/decks/${deckId}`} className="hover:text-ink-900">
           ✕ Exit
         </Link>
-        <span>
-          {pos + 1} / {total}
-        </span>
+        <div className="flex items-center gap-2">
+          {isLimited && (
+            <span className="rounded-full bg-accent/10 px-2 py-0.5 text-xs font-medium text-accent">
+              First {cards.length} of {deckCardCount}
+            </span>
+          )}
+          <span>
+            {pos + 1} / {total}
+          </span>
+        </div>
       </div>
       <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-ink-100">
         <div

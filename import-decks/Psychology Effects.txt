@@ -1,0 +1,31 @@
+# Psychology Effects — front | back (one card per line). Drop this file on the "Create a deck" page.
+Zeigarnik effect | We remember unfinished tasks better than completed ones.
+Placebo effect | A fake treatment can produce real improvement because we expect it to work.
+Halo effect | One positive trait shapes our overall impression of a person.
+Pygmalion effect | Higher expectations placed on people tend to improve their performance.
+Bystander effect | The more people present, the less likely any single person steps in to help.
+Mere exposure effect | We tend to like things more simply because they're familiar.
+Spotlight effect | We overestimate how much others notice and judge us.
+Cocktail party effect | You can focus on one conversation in a noisy room, yet still catch your name across it.
+Barnum effect | Vague, general personality descriptions feel uniquely accurate, as with horoscopes.
+Frequency illusion | After noticing something new, you suddenly seem to see it everywhere.
+Peak-end rule | We judge an experience mostly by its most intense moment and by how it ended.
+Flashbulb memory | Vivid, confident memories of shocking events, often less accurate than they feel.
+Priming | Exposure to one stimulus unconsciously influences your response to a later one.
+Contrast effect | Our judgment of something shifts depending on what we compare it against.
+Von Restorff effect | The item that stands out from the rest is the one we remember.
+Serial position effect | We best recall the first and last items in a list.
+Tip-of-the-tongue | Knowing a word is there but being momentarily unable to retrieve it.
+Cognitive dissonance | The discomfort of holding conflicting beliefs pushes us to rationalize.
+Foot-in-the-door | Agreeing to a small request makes us likelier to agree to a bigger one later.
+Door-in-the-face | After refusing a large request, we're likelier to agree to a smaller follow-up.
+Hawthorne effect | People change their behavior when they know they're being observed.
+Social loafing | People tend to put in less effort in a group than when working alone.
+Diffusion of responsibility | In a group, each person feels less personally responsible to act.
+Endowment effect | We value things more highly once we own them.
+Rosy retrospection | We remember the past as better than it actually was.
+Reminiscence bump | We recall more memories from our teens and twenties than from other years.
+Chameleon effect | We unconsciously mimic the gestures and speech of people we're with.
+Misinformation effect | Information encountered later can distort our memory of an earlier event.
+Choice overload | Too many options make it harder to decide and less satisfying to choose.
+Pratfall effect | A small, humanizing blunder can make a competent person more likeable.

@@ -1,0 +1,31 @@
+# Space and Astronomy — front | back (one card per line). Drop this file on the "Create a deck" page.
+Closest planet to the Sun? | Mercury.
+Hottest planet in the solar system? | Venus, due to its runaway greenhouse atmosphere.
+Largest planet? | Jupiter; more than 1,300 Earths would fit inside it.
+Which planet could float on water? | Saturn, because its average density is less than water's.
+What is a light-year? | The distance light travels in one year, about 9.46 trillion km.
+Nearest star to the Sun? | Proxima Centauri, about 4.24 light-years away.
+What is the Milky Way? | Our home galaxy, containing 100 to 400 billion stars.
+What is a black hole? | A region where gravity is so strong that not even light can escape.
+What is the event horizon? | The boundary of a black hole beyond which nothing can return.
+What is a supernova? | The explosive death of a massive star.
+What is a neutron star? | The ultra-dense core left after a supernova; a teaspoon would weigh billions of tonnes.
+What powers the Sun? | Nuclear fusion, turning hydrogen into helium.
+How long does sunlight take to reach Earth? | About 8 minutes and 20 seconds.
+What is the asteroid belt? | A ring of rocky bodies orbiting between Mars and Jupiter.
+What is a comet made of? | Ice, dust, and rock; a "dirty snowball" that grows a tail near the Sun.
+What is the Kuiper Belt? | A region of icy bodies beyond Neptune, home to Pluto.
+What is the Oort Cloud? | A distant shell of icy objects thought to surround the solar system.
+Why does the Moon always show one face? | It is tidally locked, rotating once per orbit of Earth.
+What causes the Moon's phases? | The changing angle of sunlight on it as it orbits Earth.
+What is a dwarf planet? | A round body orbiting the Sun that hasn't cleared its orbital path, like Pluto.
+How old is the universe? | About 13.8 billion years.
+What is the Big Bang? | The rapid expansion the universe grew from around 13.8 billion years ago.
+What is dark matter? | Invisible mass detected only by its gravity; about 27 percent of the universe.
+What is dark energy? | A mysterious force driving the accelerating expansion of the universe.
+What lies at the center of our galaxy? | A supermassive black hole called Sagittarius A*.
+Farthest human-made object from Earth? | Voyager 1, now traveling through interstellar space.
+What is a solar eclipse? | When the Moon passes between the Sun and Earth, blocking the Sun's light.
+What is the habitable zone? | The orbital range where a planet could have liquid water; the "Goldilocks zone."
+What is a galaxy? | A vast, gravitationally bound system of stars, gas, dust, and dark matter.
+How many planets are in our solar system? | Eight, since Pluto was reclassified as a dwarf planet in 2006.

@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/server";
 import { getPublicDecks, getUserDecks } from "@/lib/data";
+import { deckOfTheDay } from "@/lib/daily";
 import { DeckBrowser } from "@/components/DeckBrowser";
+import { DeckOfTheDay } from "@/components/DeckOfTheDay";
 
 export const dynamic = "force-dynamic";
 
@@ -16,6 +18,15 @@ export default async function DecksPage() {
 
   // Public decks that aren't the user's own (avoid showing them twice).
   const communityDecks = publicDecks.filter((d) => d.owner_id !== user?.id);
+
+  // A short, achievable deck to spotlight today (changes daily). Draws from the
+  // starter/community catalog plus the user's own decks so anything you've made
+  // (or imported) can show up too.
+  const featurePool = [
+    ...publicDecks,
+    ...myDecks.filter((d) => !publicDecks.some((p) => p.id === d.id)),
+  ];
+  const featured = deckOfTheDay(featurePool);
 
   return (
     <div className="mx-auto max-w-5xl px-5 py-10">
@@ -33,6 +44,8 @@ export default async function DecksPage() {
           + New deck
         </Link>
       </div>
+
+      {featured && <DeckOfTheDay deck={featured} />}
 
       <DeckBrowser
         myDecks={myDecks}

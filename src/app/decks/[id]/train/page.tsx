@@ -7,8 +7,10 @@ export const dynamic = "force-dynamic";
 
 export default async function TrainPage({
   params,
+  searchParams,
 }: {
   params: { id: string };
+  searchParams: { limit?: string };
 }) {
   const supabase = createClient();
   const {
@@ -29,8 +31,17 @@ export default async function TrainPage({
     .eq("deck_id", deck.id)
     .order("position", { ascending: true });
 
-  const cards = (cardData ?? []) as Card[];
-  if (cards.length === 0) notFound();
+  const allCards = (cardData ?? []) as Card[];
+  if (allCards.length === 0) notFound();
+
+  // Optional "study limit": restrict the session to the first N cards (by
+  // position) so the user can pace how many new cards they take on.
+  const parsedLimit = Number.parseInt(searchParams.limit ?? "", 10);
+  const limit =
+    Number.isFinite(parsedLimit) && parsedLimit > 0
+      ? Math.min(parsedLimit, allCards.length)
+      : null;
+  const cards = limit ? allCards.slice(0, limit) : allCards;
 
   // Load the user's existing progress for this deck (if signed in).
   let progress: Record<string, CardProgress> = {};
@@ -50,6 +61,7 @@ export default async function TrainPage({
       deckId={deck.id}
       deckTitle={deck.title}
       cards={cards}
+      deckCardCount={allCards.length}
       initialProgress={progress}
       isAuthed={!!user}
     />

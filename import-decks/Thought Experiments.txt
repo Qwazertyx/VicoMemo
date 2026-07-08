@@ -1,0 +1,31 @@
+# Thought Experiments — front | back (one card per line). Drop this file on the "Create a deck" page.
+Trolley problem | Do you pull a lever to divert a runaway trolley, killing one person to save five? Weighs action against consequence.
+Ship of Theseus | If every plank is replaced over time, is it still the same ship? A puzzle about identity and change.
+Schrödinger's cat | A cat in a sealed box is both alive and dead until observed, illustrating quantum superposition.
+Brain in a vat | How could you ever know you're not just a brain being fed simulated experiences?
+The experience machine | Would you plug into a machine giving perfect pleasant experiences forever? Tests whether pleasure is all that matters.
+Veil of ignorance | Design society's rules without knowing who you'll be in it, as a test of true fairness.
+Chinese room | Can a person follow rules to output Chinese without understanding it? Questions whether machines truly "understand."
+Mary's room | A scientist knows all physical facts about color but has only seen black and white. Does she learn something new on seeing red?
+The teletransporter | If a machine destroys you and rebuilds an exact copy elsewhere, is that person still you?
+Buridan's ass | A donkey equally hungry and thirsty, exactly between food and water, starves unable to choose.
+Achilles and the tortoise | Achilles seemingly can't overtake a tortoise if he must first reach where it just was: a paradox of infinite steps.
+Infinite monkey theorem | A monkey hitting keys at random forever would eventually type all of Shakespeare.
+Newcomb's paradox | Take one box or two, when a near-perfect predictor has already bet on your choice? Pits free will against prediction.
+Prisoner's dilemma | Two accomplices are each better off betraying, yet both are worse off if both do. Why cooperation is hard.
+Tragedy of the commons | Individuals acting in self-interest deplete a shared resource that everyone needs.
+Sorites paradox | Remove one grain at a time: at what point does a heap stop being a heap? On vague concepts.
+The utility monster | A being that gains far more pleasure from resources than anyone else challenges "the greatest good for the greatest number."
+Plato's cave | Prisoners see only shadows on a wall and mistake them for reality, a lesson on perception versus truth.
+The last man | If you were the last person alive, would it be wrong to destroy nature? Tests whether nature has intrinsic value.
+Swampman | Lightning turns a swamp into an exact copy of a person. Is it the same person, with the same thoughts?
+Pascal's wager | Believing in God is framed as the "safe bet" given a possibly infinite payoff: a decision under uncertainty.
+The floating man | A person created floating and sensing nothing would still know they exist, an early "I think, therefore I am."
+Grandfather paradox | If you traveled back and stopped your grandparents from meeting, could you exist to do it?
+Molyneux's problem | Could someone blind from birth, on suddenly gaining sight, tell a cube from a sphere by sight alone?
+The beetle in a box | Everyone has a box only they can look inside. Can we all mean the same by "beetle"? On private experience.
+The lottery paradox | It seems rational to believe each ticket will lose, yet irrational to believe every ticket will lose.
+Zombie argument | Could there be a being physically identical to you but with no inner experience? Probes consciousness.
+Theseus' teleporter twin | If your copy is made before the original is destroyed, which one is you?
+The Chinese nation | If a whole nation passed signals to simulate a brain, would that system be conscious?
+Original position | Choosing the rules of a game you must then play, but without knowing which player you'll be.

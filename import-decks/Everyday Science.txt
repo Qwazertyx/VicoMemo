@@ -1,0 +1,31 @@
+# Everyday Science (Why does...) — front | back (one card per line). Drop this file on the "Create a deck" page.
+Why do onions make you cry? | Cutting them releases a sulfur gas that irritates your eyes.
+Why is the sky blue? | Air scatters the Sun's shorter blue wavelengths more than the others.
+Why are sunsets red? | Low-angle sunlight passes through more air, scattering away the blue and leaving red.
+Why does ice float? | Water expands as it freezes, making ice less dense than liquid water.
+Why do we get goosebumps? | Tiny muscles raise our hairs, a leftover reflex from furrier ancestors.
+Why does your stomach growl? | Gas and fluid moving through your intestines create the sound.
+Why does bread go stale? | Its starch gradually recrystallizes, a process called retrogradation.
+Why is the ocean salty? | Rivers carry dissolved minerals from rocks into the sea, where they concentrate.
+Why do we hiccup? | Sudden spasms of the diaphragm are followed by the vocal cords snapping shut.
+Why does soda fizz? | Dissolved carbon dioxide escapes as bubbles when the pressure is released.
+Why do sliced apples turn brown? | An enzyme reacts with oxygen when the flesh is exposed, a kind of oxidation.
+Why do we dream? | Likely for memory processing and emotional regulation, though it's still debated.
+Why does metal feel colder than wood? | Metal conducts heat away from your hand faster, even at the same temperature.
+Why do stars twinkle? | Their light bends as it passes through Earth's shifting layers of air.
+Why does spicy food feel hot? | Capsaicin triggers the same nerve receptors that detect heat.
+Why does your recorded voice sound wrong? | Normally you also hear it through bone conduction, which adds bass you lose on tape.
+Why do bruises change color? | Your body breaks down the leaked blood, cycling through red, purple, green, and yellow.
+Why does helium make your voice squeaky? | Sound travels faster in helium, raising the pitch of your voice's resonance.
+Why do we sweat? | Evaporating sweat cools the skin and helps regulate body temperature.
+Why do leaves change color in autumn? | Green chlorophyll fades, revealing the yellow and orange pigments beneath.
+Why does static electricity shock you? | Built-up charge suddenly jumps to a conductor, such as a metal doorknob.
+Why do we get brain freeze? | Cold on the roof of the mouth rapidly changes blood flow, triggering a headache.
+Why is blood red? | Iron in hemoglobin turns red when it binds with oxygen.
+Why does rain smell earthy? | The scent is "petrichor," partly from a soil compound called geosmin.
+Why do we blush? | Adrenaline widens the blood vessels in the face when we feel embarrassed.
+Why does the Moon look bigger near the horizon? | It's an optical illusion; the Moon is the same size as when it's overhead.
+Why do cats purr? | Often from contentment, but also to self-soothe when stressed or injured.
+Why does cut grass smell so strong? | The plant releases chemicals as a distress signal when its blades are damaged.
+Why do we yawn? | It's not fully understood; it may help cool the brain or spread through social contagion.
+Why does hot food smell stronger than cold? | Heat makes aroma molecules evaporate faster, so more reach your nose.

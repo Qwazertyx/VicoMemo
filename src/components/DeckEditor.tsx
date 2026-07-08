@@ -5,6 +5,8 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
 import { CATEGORY_OPTIONS, type Card, type Category, type Deck } from "@/lib/types";
+import { CardImportZone } from "@/components/CardImportZone";
+import { chunk, type ParsedCard } from "@/lib/import";
 
 const CATEGORIES = CATEGORY_OPTIONS;
 
@@ -81,6 +83,31 @@ export function DeckEditor({
     setCards((prev) => [...prev, data as Card]);
     setFront("");
     setBack("");
+  }
+
+  async function importCards(parsed: ParsedCard[]) {
+    setError(null);
+    const startPosition =
+      cards.reduce((max, c) => Math.max(max, c.position), 0) + 1;
+    const rows = parsed.map((c, i) => ({
+      deck_id: deck.id,
+      front: c.front,
+      back: c.back,
+      position: startPosition + i,
+    }));
+
+    for (const batch of chunk(rows, 500)) {
+      const { data, error } = await supabase
+        .from("cards")
+        .insert(batch)
+        .select("*");
+      if (error) {
+        setError(error.message);
+        throw error; // keep the parsed cards in the import box so they can retry
+      }
+      setCards((prev) => [...prev, ...((data ?? []) as Card[])]);
+    }
+    router.refresh();
   }
 
   async function updateCard(id: string, patch: Partial<Card>) {
@@ -223,6 +250,18 @@ export function DeckEditor({
           {adding ? "Adding…" : "+ Add card"}
         </button>
       </form>
+
+      {/* Bulk import */}
+      <div className="mt-4 rounded-2xl border border-ink-100 bg-white p-5">
+        <h2 className="text-sm font-semibold uppercase tracking-wider text-ink-400">
+          Import cards from a file
+        </h2>
+        <p className="mt-1 mb-3 text-sm text-ink-500">
+          Drop a .txt file to add lots of cards at once. They&rsquo;re appended
+          to the end of this deck.
+        </p>
+        <CardImportZone onImport={importCards} importLabel="Add to deck" />
+      </div>
 
       {error && (
         <p className="mt-4 rounded-lg bg-bad/10 px-3 py-2 text-sm text-bad">

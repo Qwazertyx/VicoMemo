@@ -1,0 +1,31 @@
+# Cognitive Biases — front | back (one card per line). Drop this file on the "Create a deck" page.
+Confirmation bias | Favoring information that confirms what you already believe, and ignoring what contradicts it.
+Survivorship bias | Focusing on those who "survived" a process and overlooking those who didn't, skewing conclusions.
+Dunning-Kruger effect | When people with low skill overestimate their ability, because they lack the skill to see their mistakes.
+Anchoring | Relying too heavily on the first number or fact you hear when making decisions.
+Availability heuristic | Judging how likely something is by how easily examples come to mind.
+Sunk cost fallacy | Continuing something because of what you've already invested, rather than its future value.
+Hindsight bias | Believing, after an event, that you "knew it all along."
+Halo effect | Letting one good trait, like attractiveness, color your overall judgment of someone.
+Bandwagon effect | Adopting a belief mainly because many other people hold it.
+Negativity bias | Giving more weight to bad experiences than to good ones of equal size.
+Framing effect | Reacting differently to the same information depending on how it is presented.
+Self-serving bias | Crediting yourself for successes but blaming outside factors for failures.
+Fundamental attribution error | Blaming others' character but excusing your own behavior as circumstance.
+Optimism bias | Overestimating the chance of good outcomes and underestimating the bad.
+In-group bias | Favoring people who belong to your own group.
+Recency bias | Over-weighting the most recent information or events.
+Loss aversion | Feeling the pain of a loss about twice as strongly as the pleasure of an equal gain.
+Status quo bias | Preferring things to stay the same, even when change would help.
+Gambler's fallacy | Believing past random events change the odds of future ones, like "red is due."
+Spotlight effect | Overestimating how much other people notice your appearance and actions.
+Curse of knowledge | Once you know something, struggling to imagine what it's like not to know it.
+Base rate fallacy | Ignoring general statistics in favor of specific, vivid information.
+Illusory correlation | Seeing a relationship between two things that isn't really there.
+Bias blind spot | Recognizing biases in others but failing to see them in yourself.
+Planning fallacy | Underestimating how long a task will take, despite past experience.
+Authority bias | Giving more weight to an opinion just because an authority figure holds it.
+Reactance | Wanting to do the opposite when you feel someone is restricting your freedom.
+IKEA effect | Valuing something more highly simply because you built or assembled it yourself.
+False consensus effect | Overestimating how much other people share your beliefs and habits.
+Choice-supportive bias | Remembering your past choices as better than they actually were.

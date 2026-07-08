@@ -25,7 +25,11 @@ export function AuthForm({ mode }: { mode: Mode }) {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(
+    params.get("error") === "confirmation"
+      ? "That confirmation link was invalid or has expired. Try logging in, or sign up again."
+      : null
+  );
   const [info, setInfo] = useState<string | null>(null);
 
   const isSignup = mode === "signup";
@@ -41,6 +45,12 @@ export function AuthForm({ mode }: { mode: Mode }) {
         const { data, error } = await supabase.auth.signUp({
           email,
           password,
+          options: {
+            // Where the confirmation link returns to. Uses the current origin
+            // so it works on localhost and in production alike, then lands the
+            // user back in the app (logged in) via the /auth/callback handler.
+            emailRedirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent(redirect)}`,
+          },
         });
         if (error) throw error;
         // If email confirmation is disabled, a session is returned immediately.
@@ -49,7 +59,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
           router.refresh();
         } else {
           setInfo(
-            "Account created! Check your email to confirm, then log in."
+            "Account created! Check your email and click the confirmation link — it'll bring you right back here, logged in."
           );
         }
       } else {

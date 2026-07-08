@@ -5,6 +5,8 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/client";
 import { CATEGORY_OPTIONS, type Category } from "@/lib/types";
+import { CardImportZone } from "@/components/CardImportZone";
+import { chunk, type ParsedCard } from "@/lib/import";
 
 const CATEGORIES = CATEGORY_OPTIONS;
 
@@ -16,8 +18,15 @@ export default function NewDeckPage() {
   const [description, setDescription] = useState("");
   const [category, setCategory] = useState<Category>("other");
   const [isPublic, setIsPublic] = useState(false);
+  const [importedCards, setImportedCards] = useState<ParsedCard[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
+  function onImportParsed(cards: ParsedCard[], fileName?: string) {
+    setImportedCards(cards);
+    // Prefill the title from the file name if the user hasn't typed one.
+    if (fileName && !title.trim()) setTitle(fileName);
+  }
 
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -43,6 +52,23 @@ export default function NewDeckPage() {
         .select("id")
         .single();
       if (error) throw error;
+
+      // Bulk-insert any imported cards, batched to keep requests reasonable.
+      if (importedCards.length > 0) {
+        const rows = importedCards.map((c, i) => ({
+          deck_id: data.id,
+          front: c.front,
+          back: c.back,
+          position: i + 1,
+        }));
+        for (const batch of chunk(rows, 500)) {
+          const { error: cardsError } = await supabase
+            .from("cards")
+            .insert(batch);
+          if (cardsError) throw cardsError;
+        }
+      }
+
       router.push(`/decks/${data.id}/edit`);
       router.refresh();
     } catch (err) {
@@ -121,6 +147,13 @@ export default function NewDeckPage() {
           </span>
         </label>
 
+        <div>
+          <label className="mb-1 block text-sm font-medium text-ink-700">
+            Add cards from a file <span className="text-ink-400">(optional)</span>
+          </label>
+          <CardImportZone onParsed={onImportParsed} busy={loading} />
+        </div>
+
         {error && (
           <p className="rounded-lg bg-bad/10 px-3 py-2 text-sm text-bad">
             {error}
@@ -132,7 +165,11 @@ export default function NewDeckPage() {
           disabled={loading || !title.trim()}
           className="w-full rounded-xl bg-ink-900 px-4 py-2.5 text-sm font-medium text-white hover:bg-ink-800 disabled:opacity-60"
         >
-          {loading ? "Creating…" : "Create & add cards"}
+          {loading
+            ? "Creating…"
+            : importedCards.length > 0
+              ? `Create deck with ${importedCards.length} card${importedCards.length === 1 ? "" : "s"}`
+              : "Create & add cards"}
         </button>
       </form>
     </div>

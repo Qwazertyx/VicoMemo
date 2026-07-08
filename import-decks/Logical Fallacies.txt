@@ -1,0 +1,31 @@
+# Logical Fallacies — front | back (one card per line). Drop this file on the "Create a deck" page.
+Ad hominem | Attacking the person making an argument instead of the argument itself.
+Straw man | Misrepresenting someone's argument into a weaker version that's easier to attack.
+False dilemma | Presenting only two options when in fact more exist.
+Slippery slope | Claiming one small step will inevitably lead to extreme consequences.
+Appeal to authority | Treating a claim as true just because an authority figure said so.
+Appeal to popularity | Arguing something is true because many people believe it.
+Circular reasoning | Using the conclusion itself as one of the premises.
+Begging the question | Assuming the very thing you're trying to prove.
+Hasty generalization | Drawing a broad conclusion from too little evidence.
+Post hoc fallacy | Assuming that because B followed A, A must have caused B.
+Correlation vs causation | Treating two things that occur together as cause and effect.
+Appeal to emotion | Manipulating feelings instead of making a valid argument.
+Appeal to ignorance | Claiming something is true because it hasn't been proven false.
+Tu quoque (whataboutism) | Deflecting criticism by pointing to the accuser's own faults.
+No true Scotsman | Redefining a group to exclude an inconvenient counterexample.
+Red herring | Introducing an irrelevant point to distract from the real issue.
+Loaded question | Asking a question with a damaging assumption built in.
+Equivocation | Using a word with two meanings to mislead.
+Genetic fallacy | Judging a claim by its origin rather than its actual merit.
+Appeal to nature | Arguing something is good simply because it's "natural."
+False equivalence | Treating two very different things as if they're the same.
+Middle ground fallacy | Assuming the truth must be a compromise between two positions.
+Moving the goalposts | Demanding more evidence after your original demand has been met.
+Cherry picking | Citing only the evidence that supports you and ignoring the rest.
+Composition fallacy | Assuming what's true of the parts must be true of the whole.
+Division fallacy | Assuming what's true of the whole must be true of each part.
+Gish gallop | Overwhelming an opponent with many weak arguments at once.
+Anecdotal fallacy | Using a single personal story to override strong statistical evidence.
+Appeal to tradition | Arguing something is right because it has always been done that way.
+Bandwagon fallacy | "Everyone is doing it, so it must be correct."

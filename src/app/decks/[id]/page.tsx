@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
 import { Flashcard } from "@/components/Flashcard";
+import { DeckTrainControls } from "@/components/DeckTrainControls";
 import type { Card, Deck } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
@@ -52,25 +53,21 @@ export default async function DeckDetailPage({
           </p>
         </div>
 
-        <div className="flex flex-wrap gap-2">
-          {cards.length > 0 && (
-            <Link
-              href={`/decks/${deck.id}/train`}
-              className="rounded-xl bg-ink-900 px-5 py-2.5 text-sm font-medium text-white hover:bg-ink-800"
-            >
-              Train this deck
-            </Link>
-          )}
-          {isOwner && (
+        {isOwner && (
+          <div className="flex flex-wrap gap-2">
             <Link
               href={`/decks/${deck.id}/edit`}
               className="rounded-xl border border-ink-200 px-5 py-2.5 text-sm font-medium text-ink-700 hover:bg-ink-100"
             >
               Edit
             </Link>
-          )}
-        </div>
+          </div>
+        )}
       </div>
+
+      {cards.length > 0 && (
+        <DeckTrainControls deckId={deck.id} cardCount={cards.length} />
+      )}
 
       {cards.length === 0 ? (
         <p className="mt-10 rounded-2xl border border-dashed border-ink-200 p-6 text-sm text-ink-500">

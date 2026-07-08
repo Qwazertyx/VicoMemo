@@ -1,17 +1,31 @@
 export type Category =
   | "language"
   | "geography"
-  | "health"
   | "science"
+  | "history"
+  | "philosophy"
+  | "psychology"
+  | "arts"
+  | "technology"
+  | "math"
+  | "health"
   | "learning"
+  | "trivia"
   | "other";
 
 export const CATEGORY_OPTIONS: { value: Category; label: string }[] = [
   { value: "language", label: "Language" },
   { value: "geography", label: "Geography" },
   { value: "science", label: "Science" },
+  { value: "history", label: "History" },
+  { value: "philosophy", label: "Philosophy" },
+  { value: "psychology", label: "Psychology" },
+  { value: "arts", label: "Arts & Culture" },
+  { value: "technology", label: "Technology" },
+  { value: "math", label: "Math" },
   { value: "health", label: "Health" },
   { value: "learning", label: "Learning" },
+  { value: "trivia", label: "Trivia" },
   { value: "other", label: "Other" },
 ];
 

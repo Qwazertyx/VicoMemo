@@ -12,12 +12,21 @@ do $$
 begin
   if not exists (select 1 from pg_type where typname = 'deck_category') then
     create type deck_category as enum
-      ('language', 'geography', 'health', 'science', 'learning', 'other');
+      ('language', 'geography', 'science', 'history', 'philosophy',
+       'psychology', 'arts', 'technology', 'math', 'health', 'learning',
+       'trivia', 'other');
   end if;
 end $$;
 
--- If the type already exists from an earlier run, make sure 'learning' is present.
+-- If the type already exists from an earlier run, make sure newer values exist.
 alter type deck_category add value if not exists 'learning';
+alter type deck_category add value if not exists 'history';
+alter type deck_category add value if not exists 'philosophy';
+alter type deck_category add value if not exists 'psychology';
+alter type deck_category add value if not exists 'arts';
+alter type deck_category add value if not exists 'technology';
+alter type deck_category add value if not exists 'math';
+alter type deck_category add value if not exists 'trivia';
 
 -- ---------- profiles ----------
 create table if not exists public.profiles (
